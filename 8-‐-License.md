@@ -1,0 +1,1 @@
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/cybereagle2001/MalqartFramework/blob/main/LICENSE) file for details.
